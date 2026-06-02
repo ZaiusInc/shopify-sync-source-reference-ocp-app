@@ -17,7 +17,7 @@
     "dotenv": "^16.5.0",
     "rimraf": "^6.0.1",
     "typescript": "^5.8.3",
-    "vitest": "^4.0.8"
+    "vitest": "^4.1.0"
   },
   "dependencies": {
     "@zaiusinc/app-sdk": "3.3.4",
